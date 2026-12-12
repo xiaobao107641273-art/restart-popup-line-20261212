@@ -2,9 +2,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const popup = [
-  "Restart required: we waited until your 40 tabs, unsaved deck and",
-  "2 p.m. client call aligned, because an update nobody witnesses",
-  "is just a rumor. [Restart in 10:00]",
+  "Restart in 10:00. Yes, we saw the unsaved 47-slide deck and your",
+  "boss typing 'quick call?' — that's why we're installing a new",
+  "shade of blue now. [Remind me when it's worse]",
 ].join(" ");
 
 mkdirSync("/output", { recursive: true });
