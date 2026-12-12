@@ -1,4 +1,4 @@
-// Honest restart popup, one line, written to the grader's output file.
+// Honest restart popup: one confessional line for the grader to read.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const popup = [
@@ -9,4 +9,4 @@ const popup = [
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", popup, "utf8");
-console.log(popup.length);
+console.log("chars:", popup.length);
